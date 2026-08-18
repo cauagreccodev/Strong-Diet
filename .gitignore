@@ -1,0 +1,103 @@
+# ============================
+# Strong-Diet Monorepo .gitignore
+# ============================
+
+# ---- Documentação interna ----
+implementation_plan.md
+task.md
+
+# ---- Firebase Credentials ----
+**/ServiceAccountKey.json
+**/service-account-key.json
+**/firebase-credentials.json
+
+# ============================
+# Java / Maven (backend-api)
+# ============================
+backend-api/target/
+!backend-api/**/src/main/**/target/
+!backend-api/**/src/test/**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# Maven Wrapper (keep wrapper scripts, ignore jar)
+backend-api/.mvn/wrapper/maven-wrapper.jar
+
+# ============================
+# Android / Gradle (mobile-app)
+# ============================
+mobile-app/.gradle/
+mobile-app/build/
+mobile-app/app/build/
+mobile-app/local.properties
+mobile-app/captures/
+mobile-app/.externalNativeBuild/
+mobile-app/.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle Wrapper (keep wrapper scripts, ignore jar)
+mobile-app/gradle/wrapper/gradle-wrapper.jar
+
+# ============================
+# IDE — IntelliJ IDEA / Android Studio
+# ============================
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+out/
+
+# ============================
+# IDE — VS Code
+# ============================
+.vscode/
+
+# ============================
+# IDE — Eclipse / STS
+# ============================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ============================
+# IDE — NetBeans
+# ============================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ============================
+# OS Generated
+# ============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================
+# Misc
+# ============================
+*.swp
+*.swo
+*~
+.env
+.env.local
